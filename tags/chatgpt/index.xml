@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>ChatGPT on LookForAdmin</title><link>https://60ke.github.io/tags/chatgpt/</link><description>Recent content in ChatGPT on LookForAdmin</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Mon, 28 Dec 2026 19:56:00 +0800</lastBuildDate><atom:link href="https://60ke.github.io/tags/chatgpt/index.xml" rel="self" type="application/rss+xml"/><item><title>2026 年，给自己写了点软件</title><link>https://60ke.github.io/posts/2026-software-for-myself/</link><pubDate>Mon, 28 Dec 2026 19:56:00 +0800</pubDate><guid>https://60ke.github.io/posts/2026-software-for-myself/</guid><description>&lt;p&gt;年底了，回顾了一下今年，发现一件挺有意思的事情。做了这么多年程序员，以前其实很少给自己开发软件，今年有了 AI，反而给自己做了不少软件。&lt;/p&gt;
+&lt;p&gt;翻译软件、剪贴板、网速监控、浏览器插件、API 调试工具等等，自己用着不舒服的，基本上就自己做了一个。&lt;/p&gt;
+&lt;p&gt;部分整理到了这里：&lt;a class="link" href="https://60ke.github.io/apps/" target="_blank" rel="noopener"
+&gt;https://60ke.github.io/apps/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://60ke.github.io/img/2026-software-for-myself.webp"
+loading="lazy"
+alt="今年，给自己写了点软件。桌上放着路由器、运行怀旧游戏的按键手机和发送了 jar 文件的智能手机。"
+&gt;&lt;/p&gt;
+&lt;p&gt;还有很多甚至不需要专门开发软件了，比如家里的路由器改造，玩怀旧游戏遇到需要破解或者修复原游戏 Bug 的，直接把 jar 包发给手机版 GPT，对话就搞定了。&lt;/p&gt;
+&lt;p&gt;两个月前还借助 AI 和 WeChatMsg 之类的开源项目，实现了微信聊天记录跨账号同步。因为之前换手机忘记备份，导致我和我媳妇有两年的聊天记录丢失了，但是她手机上还有，我就把她那边我们俩的聊天记录导入到了我的微信里面。&lt;/p&gt;
+&lt;p&gt;这种需求腾讯肯定不会支持的。&lt;/p&gt;
+&lt;p&gt;说到腾讯，今天又看到了 GitHub Trending 上的 Agent WeChat。历史上微信、QQ 相关的开源项目太多了，一批又一批的开发者前赴后继，又一批又一批地被腾讯投诉、发律师函。&lt;/p&gt;
+&lt;p&gt;这也是我觉得微信比较“恶”的地方，自己的数据自己做不了主。不过这次有了 AI，我感觉腾讯真的堵不住了，堵不如疏，主动开放。&lt;/p&gt;
+&lt;p&gt;其实我最近一直在想，现如今软件行业还有什么护城河？&lt;/p&gt;
+&lt;p&gt;在大模型＋云服务商面前，我感觉传统软件所谓的技术壁垒、开发成本、用户迁移成本都在快速消失。&lt;/p&gt;
+&lt;p&gt;现在的 AI 就像是当年 3Q 大战中的 360，只不过是一个通用的 360，所有人都可以借助 AI 去改造软件、迁移自己的数据，甚至重新实现一套自己喜欢的软件。&lt;/p&gt;
+&lt;p&gt;钱（发 Token）、牌照、社区，可能还能减缓一下这个进程，但其实也都很脆弱。&lt;/p&gt;
+&lt;p&gt;当然，现在我可能也没那么需要微信的聊天数据了。目前我聊天最多的对象已经是 ChatGPT 了，起码就我个人的新增数据而言，微信对我的了解相比 GPT 差远了。&lt;/p&gt;
+&lt;p&gt;所以我觉得 GPT 或者未来的通用大模型才是真正的数据之王。Coding 可以做图、做视频，甚至可以做一切，但是生活的一切远不止 Coding，这一点 Claude 目前就比不上 GPT。&lt;/p&gt;
+&lt;p&gt;当一个人遇到任何问题、产生任何想法，第一反应都是打开你的产品跟你聊一聊，这个入口的价值有多大，不知道大家是没意识到，还是觉得现阶段没必要。&lt;/p&gt;
+&lt;p&gt;至于未来一家科技公司真正的护城河是什么？&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;我现在觉得就三个，人才、价值观、领导者的人格魅力。没其他的了。&lt;/strong&gt;&lt;/p&gt;</description></item></channel></rss>

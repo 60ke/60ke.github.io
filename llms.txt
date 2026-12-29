@@ -1,0 +1,40 @@
+# LookForAdmin
+
+> LookForAdmin 的技术博客，分享 Go 和 Rust 开发实践、AI 编程助手源码分析、浏览器扩展和独立软件的设计与实现。
+
+## 文章
+
+- [2026 年，给自己写了点软件](https://60ke.github.io/posts/2026-software-for-myself/)（2026-12-28）回顾 2026 年用 AI 给自己开发翻译工具、剪贴板、网速监控和浏览器扩展的经历，以及这些工具解决的日常问题。
+
+- [Codex vs Claude Code /init 命令深度对比：两大 AI 编码助手的项目初始化设计差异](https://60ke.github.io/posts/codex-claude-init-command-comparison/)（2026-05-27）对照 Codex 与 Claude Code 的 /init 命令，分析项目扫描、指令文件生成和初始化流程的设计差异。
+
+- [OpenAI Codex /init 命令深度剖析：项目初始化的完整链路](https://60ke.github.io/posts/openai-codex-init-command/)（2026-05-27）从命令入口追踪 Codex /init 的执行过程，解释它如何分析项目并生成 AGENTS.md。
+
+- [OpenBridge 开发设计与实现：构建一个开放的 AI 浏览器桥](https://60ke.github.io/posts/openbridge-development-design/)（2026-05-25）拆解 OpenBridge 的三层架构、浏览器扩展与 AI Agent 的通信流程、安全边界及安装接入方式。
+
+- [OpenAI Codex 上下文压缩源码剖析：Memento 策略与跨 Turn 记忆传递](https://60ke.github.io/posts/openai-codex-context-compaction/)（2026-05-24）从 Codex 源码分析上下文压缩如何触发，Memento 策略怎样保留关键信息并传递给下一轮对话。
+
+- [OpenAI Codex /goal 源码级剖析：持久化目标系统的设计与实现](https://60ke.github.io/posts/openai-codex-goal-implementation/)（2026-05-24）追踪 Codex /goal 命令的实现，分析目标的创建、持久化、状态更新与跨轮次执行。
+
+- [从零构建并微调一个类大模型](https://60ke.github.io/posts/%E4%BB%8E%E9%9B%B6%E6%9E%84%E5%BB%BA%E5%B9%B6%E5%BE%AE%E8%B0%83%E4%B8%80%E4%B8%AA%E7%B1%BB%E5%A4%A7%E6%A8%A1%E5%9E%8B/)（2025-07-01）用两个整数比大小的任务，从零搭建 Transformer 编码器，演示数据构造、模型训练和多轮微调。
+
+- [使用rust加速python](https://60ke.github.io/posts/%E4%BD%BF%E7%94%A8rust%E5%8A%A0%E9%80%9Fpython/)（2023-07-01）用 PyO3 和 maturin 把 Rust 函数打包成 Python 扩展，以斐波那契数列对比递归、迭代和纯 Python 实现。
+
+- [go泛型实践](https://60ke.github.io/posts/go%E6%B3%9B%E5%9E%8B%E5%AE%9E%E8%B7%B5/)（2022-03-29）从 Go 1.18 的类型参数和约束出发，结合算法实例讨论泛型的使用方式、性能影响与适用场景。
+
+- [go汇编](https://60ke.github.io/posts/go%E6%B1%87%E7%BC%96/)（2021-12-13）介绍 Go 的 Plan 9 风格汇编语法，结合示例理解寄存器、函数调用与底层优化。
+
+- [write a antlr4 visitor with golang](https://60ke.github.io/posts/antlr4/)（2021-05-11）用 Go 实现 ANTLR4 Visitor，从搭建环境、生成解析器到遍历语法树，记录实践中的注意事项。
+
+- [go调用RUST](https://60ke.github.io/posts/go%E8%B0%83%E7%94%A8rust/)（2021-04-06）用 Cargo 构建 Rust 库，演示如何从 Go 调用 Rust 函数，以及如何配置编译和链接。
+
+- [获取ipa、脱壳](https://60ke.github.io/posts/%E8%8E%B7%E5%8F%96%E8%84%B1%E5%A3%B3ipa/)（2020-03-20）记录 iOS 应用 IPA 文件的获取与分析实践，梳理设备环境、文件格式和操作中遇到的问题。
+
+- [sgx开发](https://60ke.github.io/posts/sgx/)（2020-01-17）记录使用 Rust 和 Teaclave SGX SDK 开发的环境版本、依赖选择与常见兼容性问题。
+
+- [python爬取微博](https://60ke.github.io/posts/python%E7%88%AC%E5%8F%96%E5%BE%AE%E5%8D%9A/)（2017-04-05）记录在 Windows 7 和 Python 2.7 环境下获取微博内容的早期实践，文中环境和接口为当时版本。
+
+## 更多
+- [关于作者](https://60ke.github.io/about/)
+- [文章归档](https://60ke.github.io/archives/)
+- [RSS](https://60ke.github.io/index.xml)
