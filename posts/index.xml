@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on LookForAdmin</title><link>https://60ke.github.io/posts/</link><description>Recent content in Posts on LookForAdmin</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Wed, 30 Dec 2026 19:30:00 +0800</lastBuildDate><atom:link href="https://60ke.github.io/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>做 Claude Code 和 Codex 的人怎么用 AI？</title><link>https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/</link><pubDate>Wed, 30 Dec 2026 19:04:00 +0800</pubDate><guid>https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/</guid><description>&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on LookForAdmin</title><link>https://60ke.github.io/posts/</link><description>Recent content in Posts on LookForAdmin</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Wed, 30 Dec 2026 19:39:00 +0800</lastBuildDate><atom:link href="https://60ke.github.io/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>做 Claude Code 和 Codex 的人怎么用 AI？</title><link>https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/</link><pubDate>Wed, 30 Dec 2026 19:04:00 +0800</pubDate><guid>https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/</guid><description>&lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;&lt;/p&gt;
 &lt;blockquote&gt;&lt;p&gt;openai 或者claude有哪些新发的博客或者技术文章或者相关的人员的采访，帮我追踪一下&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p&gt;&lt;strong&gt;ChatGPT（摘录两期访谈）&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
@@ -7,17 +7,95 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;用户&lt;/strong&gt;&lt;/p&gt;
 &lt;blockquote&gt;&lt;p&gt;帮我详细总结一下 Claude Code 负责人和 Codex 团队 Jason Liu 的这两期访谈，重点看看他们自己是怎么用 AI 的，有哪些工作流可以直接借鉴&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;ChatGPT（调研回答，有删节）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;ChatGPT（调研回答）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Boris 主要讲项目开发和代码审查，Jason 主要讲日常事务、工作记忆和团队协作。两期访谈里有三件可以直接借鉴的事。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;长期记忆&lt;/strong&gt;。每次开始工作，先读取项目背景、历史决策和未完成事项。结束时把发生的变化写回去。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;任务委派&lt;/strong&gt;。如果发现自己反复给 AI 布置同一类任务，就考虑把这一类工作交给它，并告诉它什么时候需要来问你。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;独立验收&lt;/strong&gt;。给另一个对话提供原始材料、需求和成品，让它逐项核对。重要结论回到原文或测试结果上验证。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a class="link" href="https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/#research-assistant"&gt;四阶段工作流&lt;/a&gt; · &lt;a class="link" href="https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/#six-questions"&gt;六问提示词&lt;/a&gt; · &lt;a class="link" href="https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/#six-weeks"&gt;六周实验表&lt;/a&gt; · &lt;a class="link" href="https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/#weekly-review"&gt;每周复盘&lt;/a&gt; · &lt;a class="link" href="https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/#comparison"&gt;两期对照与五个共识&lt;/a&gt; · &lt;a class="link" href="https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/#claude-code"&gt;Boris 和 Katelyn 的访谈&lt;/a&gt; · &lt;a class="link" href="https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/#codex"&gt;Jason 的访谈&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;时间点对应 YouTube 视频。以下 12 段提示词由 ChatGPT 根据访谈拟写，7 段是这次对话中的原文，另 5 段标为“手册补充”。嘉宾的具体做法附有原始出处。&lt;/p&gt;
+&lt;h2 id="research-assistant" style="scroll-margin-top:1.5rem"&gt;如何搭建一个个人 AI 研究助理？&lt;/h2&gt;
+&lt;p&gt;结合你目前对 OpenAI、Claude 技术进展和核心人物访谈的关注，我最推荐先搭建一个个人 AI 研究助理系统。&lt;/p&gt;
+&lt;h3 id="daily-discovery" style="scroll-margin-top:1.5rem"&gt;第一阶段：每天发现新信息&lt;/h3&gt;
+&lt;p&gt;这个已经帮你设置好了，每天上午 9 点检查 OpenAI 和 Anthropic 的新内容。&lt;/p&gt;
+&lt;p&gt;这次追踪按北京时间运行。查看官方博客、研究报告、开发者文章，以及创始人、研究员、工程师和产品负责人的访谈。相同内容只收录一次，优先保留首发原文、视频和文字稿。有值得关注的新内容才通知。&lt;/p&gt;
+&lt;h3 id="six-questions" style="scroll-margin-top:1.5rem"&gt;第二阶段：每篇重要文章都提炼六项内容&lt;/h3&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;请深度分析这篇文章或访谈。
+
+1. 最重要的五个观点是什么？
+2. 有哪些此前没有公开的新信息？
+3. 作者或受访者自己是如何实践的？
+4. 有哪些我可以直接复制的工作流？
+5. 哪些观点存在局限、争议或依赖特殊条件？
+6. 如果我只有30分钟，最值得验证哪一个方法？
+
+提供原始出处、具体数据和访谈时间点。
+明确区分当事人的说法和你的分析。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;h3 id="six-weeks" style="scroll-margin-top:1.5rem"&gt;第三阶段：每周亲自验证一种方法&lt;/h3&gt;
+&lt;p&gt;例如可以采用这个顺序。&lt;/p&gt;
+&lt;div style="overflow-x:auto"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;周次&lt;/th&gt;&lt;th&gt;实验内容&lt;/th&gt;&lt;th&gt;怎么判断有没有用&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;第一周&lt;/td&gt;&lt;td&gt;晨间语音记录 + AI 整理&lt;/td&gt;&lt;td&gt;能否分清已经承诺的事和随口提到的想法？&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;第二周&lt;/td&gt;&lt;td&gt;建立个人项目记忆库&lt;/td&gt;&lt;td&gt;新开一个对话，只给它项目主页，能说清下一步吗？&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;第三周&lt;/td&gt;&lt;td&gt;建立个人写作风格 Skill&lt;/td&gt;&lt;td&gt;同一种消息，自己需要修改的句子变少了吗？&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;第四周&lt;/td&gt;&lt;td&gt;执行 Agent + 审查 Agent&lt;/td&gt;&lt;td&gt;审查者能否找出事先放进草稿的错误？&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;第五周&lt;/td&gt;&lt;td&gt;AI 自动维护研究知识库&lt;/td&gt;&lt;td&gt;同一访谈的视频、文字稿和转载能否合并，保留原始出处？&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;第六周&lt;/td&gt;&lt;td&gt;让 AI 根据研究发现制作最小原型&lt;/td&gt;&lt;td&gt;用真实样本比较改动前后，结果能复现吗？&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;手册补充 · 选一项能在 30 分钟内验证的做法&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;本次材料是［文章、访谈或逐字稿］，我当前的工作是［例如每周整理 AI 动态］。
+从中只选一项能在 30 分钟内验证的做法。按以下顺序给我结果。
+
+1. 谁亲自做过什么？附原文链接和段落或视频时间。分清旧方法、当前做法和设想。
+2. 这项做法依赖什么条件？哪些条件我可能不具备？
+3. 用我已有的工具设计一个最小实验。写清输入、实际产物、停止条件和对照方法。
+4. 材料够用就直接做第一版。若缺权限，改用我提供的样本，说明覆盖范围。
+5. 给出一个能说明方法没用的反例。没有测到的效果写“未测”，不要估算提升。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;拿这两期访谈试一下。把“Jason 现在建议开 20 个置顶对话”故意放进初稿。另开一个对话，把字幕、初稿和&lt;a class="link" href="https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/#independent-review"&gt;独立审查提示词&lt;/a&gt; 一起给它，看它能不能发现时态错了。合格的检查结果应该能指出，&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=168s" target="_blank" rel="noopener"&gt;02:48&lt;/a&gt; 讲的是旧配置，&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=424s" target="_blank" rel="noopener"&gt;07:04&lt;/a&gt; 才是采访时的做法。&lt;/p&gt;
+&lt;h3 id="weekly-review" style="scroll-margin-top:1.5rem"&gt;第四阶段：让 AI 定期改进自己的工作方式&lt;/h3&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;回顾我最近一周使用 AI 完成的工作。
+
+找出：
+
+1. 我重复做了三次以上的事情。
+2. 我反复向 AI 解释的背景信息。
+3. 我经常修改 AI 输出的地方。
+4. 可以沉淀为长期记忆的偏好。
+5. 可以自动化的低风险工作。
+6. 已经没有必要保留的复杂流程。
+
+按照预计节省的时间和实施难度排序。
+
+每周只推荐最值得改进的三项，并给出具体实施方案。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;每周结束，把实验结果写回研究知识库。记录这次读到了什么、自己试了什么、哪些做法保留下来、哪些规则可以删掉。下次读到相近的文章，先查上次的实验记录。&lt;/p&gt;
+&lt;h2 id="comparison" style="scroll-margin-top:1.5rem"&gt;两期访谈的核心区别&lt;/h2&gt;
+&lt;div style="overflow-x:auto"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;对比项&lt;/th&gt;&lt;th&gt;Boris Cherny&lt;/th&gt;&lt;th&gt;Jason Liu&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;身份&lt;/td&gt;&lt;td&gt;Claude Code 创建者及负责人&lt;/td&gt;&lt;td&gt;OpenAI Codex 团队成员&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;核心场景&lt;/td&gt;&lt;td&gt;软件工程、产品研发&lt;/td&gt;&lt;td&gt;个人知识管理、工作与生活&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;AI 扮演的角色&lt;/td&gt;&lt;td&gt;一支可以自主工作的工程团队&lt;/td&gt;&lt;td&gt;深度了解自己的私人助理&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;主要交互方式&lt;/td&gt;&lt;td&gt;语音、Projects、Slack&lt;/td&gt;&lt;td&gt;语音、ChatGPT、Codex、Spaces&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;最值得学习&lt;/td&gt;&lt;td&gt;如何让 AI 长期自主执行任务&lt;/td&gt;&lt;td&gt;如何让 AI 理解自己的偏好并接管日常事务&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;h3 id="five-lessons" style="scroll-margin-top:1.5rem"&gt;两期访谈放在一起，最值得关注的五个共识&lt;/h3&gt;
+&lt;div style="overflow-x:auto"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;共识&lt;/th&gt;&lt;th&gt;Boris 的实践&lt;/th&gt;&lt;th&gt;Jason 的实践&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;减少人工调度&lt;/td&gt;&lt;td&gt;主 Agent 管理多个子任务&lt;/td&gt;&lt;td&gt;一个主要助手维护多个空间&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;尽可能使用语音&lt;/td&gt;&lt;td&gt;讨论产品、提出开发需求&lt;/td&gt;&lt;td&gt;晨间记录、安排工作&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;让 AI 拥有持续上下文&lt;/td&gt;&lt;td&gt;长期项目和记忆机制&lt;/td&gt;&lt;td&gt;云端个人记忆库&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;把经验变成规则&lt;/td&gt;&lt;td&gt;根据历史事故改进自动检测&lt;/td&gt;&lt;td&gt;根据委派错误补充偏好和例外&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;把注意力留给重要问题&lt;/td&gt;&lt;td&gt;产品创意、技术判断&lt;/td&gt;&lt;td&gt;个人决策、学习和生活&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;两个人甚至都在用 AI 安排差旅。Boris 说，参加这次访谈的机票、酒店和日历安排，是 Claude &lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=1456s" target="_blank" rel="noopener"&gt;根据 Slack 沟通记录和日程信息处理的&lt;/a&gt;。Jason 则会把&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=868s" target="_blank" rel="noopener"&gt;航班时段和座位偏好&lt;/a&gt;事先写下来。&lt;/p&gt;
 &lt;p&gt;Boris 以前会同时盯着六个终端，Jason 以前在 Codex 里置顶了 15～20 个对话。两人都讲了后来为什么改掉这套用法。&lt;/p&gt;
-&lt;p&gt;下文时间点对应 YouTube 视频。标为“对话原文”的 7 段提示词来自这次回答，另外 5 段摘自配套手册。提示词都是 ChatGPT 根据访谈拟的示例，嘉宾的实际做法单独列在前面。&lt;/p&gt;
-&lt;h2 id="boris-cherny-自己是怎么用-claude-的"&gt;Boris Cherny 自己是怎么用 Claude 的？&lt;/h2&gt;
-&lt;h3 id="一个项目里谁来管并行的任务"&gt;一个项目里，谁来管并行的任务？&lt;/h3&gt;
+&lt;h2 id="claude-code" style="scroll-margin-top:1.5rem"&gt;Boris Cherny 自己是怎么用 Claude 的？&lt;/h2&gt;
+&lt;h3 id="一个项目里谁来管并行的任务" style="scroll-margin-top:1.5rem"&gt;一个项目里，谁来管并行的任务？&lt;/h3&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=1127s" target="_blank" rel="noopener"&gt;18:47&lt;/a&gt;　Boris 估计，自己约 90% 的编程工作在桌面端 Claude Code Projects 中完成，另外约 10% 直接在 Slack 里 @Claude。他经常用语音，在家会拿着手机边走边跟 Claude 讨论。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=2182s" target="_blank" rel="noopener"&gt;36:22&lt;/a&gt;　以前睡前会尽量多启动几个任务，让它们跑一夜。现在不少任务已经在持续运行，很少需要特意留到晚上。&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=2235s" target="_blank" rel="noopener"&gt;他以前最多同时管六个终端&lt;/a&gt;。开到第六个，第一个又需要他了。每次切回去，都要先回忆这个窗口在做什么。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=2370s" target="_blank" rel="noopener"&gt;39:30&lt;/a&gt;　现在他按整个应用建项目。项目里的 Claude 分派任务，其他 Claude 之间可以互相沟通。需要人介入时，主助手说明已经做了什么、还需要什么帮助。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=1259s" target="_blank" rel="noopener"&gt;20:59&lt;/a&gt;　他举的例子是，以前要求修好某个失败的测试，现在会交代持续维护代码库，让 Claude 处理测试失败、优化持续集成流程。遇到自己反复做的同类任务，他会想能不能把这类工作一起交出去。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;提示词 1 · 持续维护项目（对话原文）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;你负责持续维护这个项目。
+&lt;p&gt;&lt;strong&gt;按照长期项目组织 AI&lt;/strong&gt;，每个项目只保留一个主要沟通入口。例如，AI 前沿技术研究、大模型公司跟踪、个人知识管理、产品开发、个人生活助理，各自维护项目背景、任务清单和决策记录。&lt;/p&gt;
+&lt;div style="overflow-x:auto"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;原来的使用方式&lt;/th&gt;&lt;th&gt;可以升级为&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;帮我总结这篇论文&lt;/td&gt;&lt;td&gt;持续追踪这个研究方向，维护知识库&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;帮我分析一次财报&lt;/td&gt;&lt;td&gt;持续跟踪公司的经营指标及其变化&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;帮我修复这个 Bug&lt;/td&gt;&lt;td&gt;持续检查这一模块的可靠性&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;帮我整理今天的邮件&lt;/td&gt;&lt;td&gt;管理待回复事项和未完成承诺&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;帮我写一篇文章&lt;/td&gt;&lt;td&gt;维护选题库、素材库和写作风格&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;帮我看看 AI 有什么新闻&lt;/td&gt;&lt;td&gt;持续发现值得学习和验证的新技术&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;对话提示词 · 持续维护项目&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;你负责持续维护这个项目。
 
 每次执行时，先读取项目背景、历史决策和未完成事项。
 
@@ -33,8 +111,14 @@
 汇报时告诉我已完成什么、发现了什么、
 有什么需要我决定，以及下一步准备做什么。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 &lt;p&gt;要让任务在关机后继续执行，需要有相应的后台运行环境。只用普通对话时，可以保留一页项目记录，下次从这页接着做。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;提示词 2 · 维护项目主页（手册补充）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;为［项目］整理一份可在新对话里直接使用的项目主页。只用我提供或授权访问的材料。
+&lt;p&gt;&lt;strong&gt;持续运行的任务怎么安排？&lt;/strong&gt;&lt;/p&gt;
+&lt;div style="overflow-x:auto"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;运行周期&lt;/th&gt;&lt;th&gt;工作内容&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;每天早上&lt;/td&gt;&lt;td&gt;检查行业动态、日程和重要消息&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;每天晚上&lt;/td&gt;&lt;td&gt;整理当天产生的笔记、任务和决策&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;每周&lt;/td&gt;&lt;td&gt;更新个人知识库，回顾未完成事项&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;出现新论文时&lt;/td&gt;&lt;td&gt;分析创新点，判断是否值得复现&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;出现项目异常时&lt;/td&gt;&lt;td&gt;收集信息、定位问题、提出处理方案&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;手册补充 · 维护项目主页&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;为［项目］整理一份可在新对话里直接使用的项目主页。只用我提供或授权访问的材料。
 每次开始时先读旧版，结束时只更新有变化的部分，保留重要决策的日期和理由。
 
 固定栏目
@@ -46,10 +130,10 @@
 - 更新规则。区分长期偏好、本项目约定和单次要求，过期规则需标明。
 
 私密笔记与团队可见内容分开。无编辑权限时给我可复制的新版和变更摘要。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;h3 id="讨论一个新想法时claude-同时做什么"&gt;讨论一个新想法时，Claude 同时做什么？&lt;/h3&gt;
+&lt;h3 id="讨论一个新想法时claude-同时做什么" style="scroll-margin-top:1.5rem"&gt;讨论一个新想法时，Claude 同时做什么？&lt;/h3&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=2849s" target="_blank" rel="noopener"&gt;47:29&lt;/a&gt;　Boris 说，有一次去优胜美地，路上大约三个小时。他用双向语音和 Claude 讨论产品想法。聊到需要验证的地方，Claude 就去查数据、读 GitHub 上的代码、做原型并实际测试。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;提示词 3 · 边讨论边验证（对话原文）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;接下来我会和你讨论一个还不成熟的想法。
+&lt;p&gt;&lt;strong&gt;对话提示词 · 边讨论边验证&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;接下来我会和你讨论一个还不成熟的想法。
 
 讨论过程中，请主动识别：
 
@@ -63,14 +147,14 @@
 
 最后给我一份经过验证的结论和仍然存在的不确定性。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=8214s" target="_blank" rel="noopener"&gt;2:16:54&lt;/a&gt;　还有个可以复现思路的性能优化案例。Claude Code 输入 @ 时会模糊匹配文件名。原先这部分用 Rust 写，和 TypeScript 之间传数据有开销。Boris 让 Claude 用 TypeScript 重写，用真实代码库反复测性能，直到超过原版。这个结果跟具体的调用方式和数据传递成本有关。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;提示词 4 · 用同一批样本比较优化前后（手册补充）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;目标是在不改变［现有行为］的前提下，改善［响应时间、内存或其他指标］。
+&lt;p&gt;&lt;strong&gt;手册补充 · 用同一批样本比较优化前后&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;目标是在不改变［现有行为］的前提下，改善［响应时间、内存或其他指标］。
 只在隔离的测试环境工作。先保存一组真实、可重复使用的样本和预期结果。
 测量原版并记录运行环境、命令与基线。定位瓶颈后再改，每轮只改一个主要因素。
 使用相同样本复测，再用预留样本检查是否只对测试集有效。
 最多尝试三轮。若正确性回退、无法可靠复现，或连续两轮没有改善，停止并说明。
 交付前后对照、测试结果、未解决风险和回退办法。不要合并或部署。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;h3 id="代码写完后谁负责检查"&gt;代码写完后，谁负责检查？&lt;/h3&gt;
+&lt;h3 id="代码写完后谁负责检查" style="scroll-margin-top:1.5rem"&gt;代码写完后，谁负责检查？&lt;/h3&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=2709s" target="_blank" rel="noopener"&gt;45:09&lt;/a&gt;　Boris 在公司反馈频道里表扬了一个新功能。同事提醒他，这个功能好像就是他做的。回看记录，前一晚他口述了想法，一个 Claude 写代码，其他 Claude 分别做代码审查、安全检查、隐私检查和审批。通过后，功能进入了&lt;strong&gt;员工内测版&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=4294s" target="_blank" rel="noopener"&gt;1:11:34&lt;/a&gt;　他也解释了自己为什么敢减少逐行读代码的时间。团队会根据过去的故障更新检测系统，比较自动检查和工程师人工检查的表现。Katelyn 在 &lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=4446s" target="_blank" rel="noopener"&gt;1:14:06&lt;/a&gt; 补充，工程师仍要明确哪些条件必须始终成立、怎么验证，遇到新问题或模型卡住时再深入排查。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=3359s" target="_blank" rel="noopener"&gt;55:59&lt;/a&gt;　Katelyn 介绍了他们试过的几种分工。&lt;/p&gt;
@@ -81,9 +165,11 @@
 &lt;li&gt;另一个任务回看过去的会话，提炼值得保留的经验。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;她说，有些实验中，在 Token 总预算相同的情况下，拿出一部分用于检查或提供建议，结果更好。Boris 在 &lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=3527s" target="_blank" rel="noopener"&gt;58:47&lt;/a&gt; 举了 COBOL 迁移到 Java 的例子。能拆开并行的工作往往完成得更快，代码质量未必跟着提高。&lt;/p&gt;
+&lt;h3 id="independent-review" style="scroll-margin-top:1.5rem"&gt;个人用户怎么做独立验收？&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;执行者 + 独立审查者 + 最终决策者（你自己）。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;普通对话就能试。先让一个对话完成工作，再开一个新对话，给它原始需求、材料和成品，独立检查。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;提示词 5 · 独立审查（对话原文）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;请作为独立审查者检查这份成果。
+&lt;p&gt;&lt;strong&gt;对话提示词 · 独立审查&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;请作为独立审查者检查这份成果。
 
 不要依赖执行者对自己工作的评价。
 
@@ -97,13 +183,17 @@
 - 哪些结论缺乏证据
 
 每个问题给出具体位置、依据和修改建议。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;这套方法也可以用在研究报告、商业分析、文章写作和代码开发上。对于能直接跑测试的任务，把测试用例、原始输出和失败样本也交给审查者。&lt;/p&gt;
+&lt;h3 id="还需要手动配置多少个-agent" style="scroll-margin-top:1.5rem"&gt;还需要手动配置多少个 Agent？&lt;/h3&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=4020s" target="_blank" rel="noopener"&gt;1:07:00&lt;/a&gt;　Boris 以前会提前定义前端、后端、Git 专家等角色，现在倾向于按任务临时决定怎么分工。他也&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=4117s" target="_blank" rel="noopener"&gt;很少再手动开启 Plan Mode&lt;/a&gt;，规划工作由 Claude 自己完成。&lt;/p&gt;
+&lt;p&gt;每隔一两个月检查一下自己的 AI 工作流，尝试删除一些复杂的 Prompt、重复的规则和不再必要的自动化，用同一组任务比较效果。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=2984s" target="_blank" rel="noopener"&gt;49:44&lt;/a&gt;　他在家里的一个例子是智能灯 App。家人也开始用，陆续提了些需求。他让 Claude 做了一个反馈表单，家人填表，Claude 改代码、打包、通过 TestFlight 分发测试版。按他的描述，大约半小时后手机上就能收到更新。&lt;/p&gt;
-&lt;h2 id="jason-liu-自己是怎么用-codex-的"&gt;Jason Liu 自己是怎么用 Codex 的？&lt;/h2&gt;
-&lt;h3 id="早上先把想到的事说一遍"&gt;早上先把想到的事说一遍&lt;/h3&gt;
+&lt;h2 id="codex" style="scroll-margin-top:1.5rem"&gt;Jason Liu 自己是怎么用 Codex 的？&lt;/h2&gt;
+&lt;h3 id="早上先把想到的事说一遍" style="scroll-margin-top:1.5rem"&gt;早上先把想到的事说一遍&lt;/h3&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=113s" target="_blank" rel="noopener"&gt;01:53&lt;/a&gt;　Jason 起床先看看 X，听一会儿音乐，戴上耳机，把正在想的事情随口说出来，存到手机语音备忘录里。他的个人电脑也能访问这些笔记。下面是把这一步接到待办清单上的一种用法。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;提示词 6 · 整理晨间口述（对话原文）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;以下是我今天早上的随意口述。
+&lt;p&gt;每天早上花 3～5 分钟，随口说出昨天想到的事情、今天要完成的工作、最近的担忧、想研究的新技术、临时想到的产品创意，以及需要别人回复的事项。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;对话提示词 · 整理晨间口述&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;以下是我今天早上的随意口述。
 
 请帮我整理成：
 
@@ -116,7 +206,7 @@
 
 区分我已经承诺的事情和随口提到的想法。
 不要自行增加我没有明确表达的承诺。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;h3 id="以前的-1520-个置顶对话分别在做什么"&gt;以前的 15～20 个置顶对话分别在做什么？&lt;/h3&gt;
+&lt;h3 id="以前的-1520-个置顶对话分别在做什么" style="scroll-margin-top:1.5rem"&gt;以前的 15～20 个置顶对话分别在做什么？&lt;/h3&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=168s" target="_blank" rel="noopener"&gt;02:48&lt;/a&gt;　以前他的记忆库是电脑上的一个文本文件目录，用 GitHub 管理。每个置顶的 Codex 对话有一项具体工作。&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;每小时读一遍 Slack，更新待办事项。&lt;/li&gt;
@@ -129,10 +219,20 @@
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=326s" target="_blank" rel="noopener"&gt;05:26&lt;/a&gt;　他把私人资料和团队可见的资料分开。例如，同事可以让自己的助手查 Jason 共享的出差安排。工作项目的发布日期有时一天内就会变，需要及时协调。个人事务变化慢，他不希望每天都收到汇报。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=416s" target="_blank" rel="noopener"&gt;06:56&lt;/a&gt;　现在每个项目先建一个空间，里面放演讲材料、会议记录、演示准备事项等。让助手 Dot 随着项目推进维护页面。特别重要的事情才单独开对话置顶。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=574s" target="_blank" rel="noopener"&gt;09:34&lt;/a&gt;　例如联系人页面，他把记录格式和更新要求放进页面本身。每次写入就按规则处理，省掉了另起一个任务定期清理格式的步骤。&lt;/p&gt;
-&lt;h3 id="他怎么让-ai-起草-slack-消息和邮件"&gt;他怎么让 AI 起草 Slack 消息和邮件？&lt;/h3&gt;
-&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=240s" target="_blank" rel="noopener"&gt;04:00&lt;/a&gt;　Jason 说，他原来每周会让自动化任务分析自己发过的 Slack 消息，维护一个叫 Write Like Me 的 Skill。下面是对话里给出的个人消息起草示例。使用时只提供自己写过、已去除敏感信息的样本。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;提示词 7 · 从本人消息中整理写作习惯（对话原文）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;请分析以下由我本人撰写的内容，建立我的个人写作风格档案。
+&lt;h3 id="knowledge-base" style="scroll-margin-top:1.5rem"&gt;一套可以直接借鉴的个人知识库结构&lt;/h3&gt;
+&lt;div style="overflow-x:auto"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;模块&lt;/th&gt;&lt;th&gt;存储内容&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;个人档案&lt;/td&gt;&lt;td&gt;身份、长期目标、专业背景、偏好&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;当前项目&lt;/td&gt;&lt;td&gt;项目目标、进展、下一步、相关资料&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;待办事项&lt;/td&gt;&lt;td&gt;任务、截止日期、依赖关系&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;联系人&lt;/td&gt;&lt;td&gt;重要联系人、沟通历史、待跟进事项&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;研究知识库&lt;/td&gt;&lt;td&gt;论文、技术文章、访谈、个人判断&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;写作风格&lt;/td&gt;&lt;td&gt;自己写过的优秀文章、邮件和消息&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;决策记录&lt;/td&gt;&lt;td&gt;做过的决定、理由及后续结果&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;经验与规则&lt;/td&gt;&lt;td&gt;AI 犯过的错误以及改进方法&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;使用 Markdown、Notion 或支持长期项目资料的 AI 工作空间都可以。关键在于让 AI &lt;strong&gt;每次工作前读取相关背景，完成工作后更新发生变化的部分&lt;/strong&gt;。&lt;/p&gt;
+&lt;h3 id="他怎么让-ai-起草-slack-消息和邮件" style="scroll-margin-top:1.5rem"&gt;他怎么让 AI 起草 Slack 消息和邮件？&lt;/h3&gt;
+&lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=240s" target="_blank" rel="noopener"&gt;04:00&lt;/a&gt;　Jason 说，他原来每周会让自动化任务分析自己发过的 Slack 消息，维护一个叫 Write Like Me 的 Skill。下面是对话里给出的个人消息起草示例。可以找出自己过去写的 20～50 条有代表性的消息，去除敏感信息后再使用。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;对话提示词 · 从本人消息中整理写作习惯&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;请分析以下由我本人撰写的内容，建立我的个人写作风格档案。
 
 重点分析：
 
@@ -147,18 +247,26 @@
 
 后续如果我提供了 AI 初稿和我的最终修改版本，
 请重点学习我反复修改的地方。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;h3 id="在会议里直接起草成果"&gt;在会议里直接起草成果&lt;/h3&gt;
+&lt;h3 id="在会议里直接起草成果" style="scroll-margin-top:1.5rem"&gt;在会议里直接起草成果&lt;/h3&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=450s" target="_blank" rel="noopener"&gt;07:30&lt;/a&gt;　以前遇到长篇 Slack 讨论，Jason 要复制相关内容，单独去问 AI。现在他可以在原讨论里 @助手，让它直接回答设计问题，或者提出一个代码修改请求。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=524s" target="_blank" rel="noopener"&gt;08:44&lt;/a&gt;　他举了两个会议中的例子。大家讨论出一个值得写的想法，当场就让 AI 启动任务，起草第一版博客。又想到有位同事应该知道这件事，就让 AI 专门写一段跟这位同事相关的摘要，附上会议链接。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;提示词 8 · 会中写出第一版（手册补充）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;根据这段经授权使用的讨论，先为［读者］写出［一页方案、博客初稿或需求说明］。
+&lt;p&gt;&lt;strong&gt;可以直接借鉴的会议工作流&lt;/strong&gt;&lt;/p&gt;
+&lt;div style="overflow-x:auto"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;会议类型&lt;/th&gt;&lt;th&gt;让 AI 当场生成的成果&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;产品讨论&lt;/td&gt;&lt;td&gt;PRD、需求文档、交互原型&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;技术讨论&lt;/td&gt;&lt;td&gt;技术方案、验证代码、风险清单&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;投资讨论&lt;/td&gt;&lt;td&gt;研究框架、待核实假设&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;商务会议&lt;/td&gt;&lt;td&gt;合作方案、跟进邮件草稿&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;内容选题会&lt;/td&gt;&lt;td&gt;文章提纲、第一版正文&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;项目复盘&lt;/td&gt;&lt;td&gt;原因分析、流程改进方案&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;目标是让会议结束的时候，第一版工作成果就已经存在。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;手册补充 · 会中写出第一版&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;根据这段经授权使用的讨论，先为［读者］写出［一页方案、博客初稿或需求说明］。
 把已决定、供讨论、缺少依据的部分分开。每个关键决定附说话人或时间点。
 另给没参会的［同事或角色］写一条不超过 120 字的消息草稿，只讲对方受什么影响、
 需要做什么、最晚何时回复。有对方能访问的原始链接就附上。
 最后只列出现在值得当场确认的两个问题。不要自行发送或发布。
 
 ［会议片段或讨论串］&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;h3 id="任务做错了下一次怎么交代"&gt;任务做错了，下一次怎么交代？&lt;/h3&gt;
+&lt;h3 id="任务做错了下一次怎么交代" style="scroll-margin-top:1.5rem"&gt;任务做错了，下一次怎么交代？&lt;/h3&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=741s" target="_blank" rel="noopener"&gt;12:21&lt;/a&gt;　Jason 以前有位行政助理 Maria。他散步时，Maria 会在电话里过一遍收件箱。有的信她可以自行回复，有的信他需要特别交代措辞。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=771s" target="_blank" rel="noopener"&gt;12:51&lt;/a&gt;　他在节目里展示了类似的差旅安排。先让 AI 找出洛杉矶拍摄、柏林活动、阿姆斯特丹演讲各自需要到场的日期，整理到一张行程页里。接下来才是安排日历和交通。他会把偏好的航班时段、座位和舱位选择条件写下来。&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=978s" target="_blank" rel="noopener"&gt;16:18&lt;/a&gt;　有一次，一位投资人约他见面，Maria 看他很忙就帮他回绝了。这里说的是他和人类助理的经历。Jason 事后意识到，自己没讲清楚遇到陌生的联系人该怎么查背景、判断优先级。&lt;/p&gt;
@@ -169,50 +277,25 @@
 &lt;li&gt;截止时间和优先级是什么？&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Boris 在 &lt;a class="link" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;amp;t=7769s" target="_blank" rel="noopener"&gt;2:09:29&lt;/a&gt; 讲过一个记忆误用的例子。用户只想把眼前的蓝色按钮改红，早期模型却记成了所有按钮都要用红色。修正规则时，适用范围也得写清楚。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;提示词 9 · 复盘一次委派错误（手册补充）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;这次我期待［结果］，实际得到［结果］。请把偏差定位到原始输入或执行步骤。
+&lt;p&gt;&lt;strong&gt;建议建立一个 AI 错误记录表&lt;/strong&gt;&lt;/p&gt;
+&lt;div style="overflow-x:auto"&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;出现的问题&lt;/th&gt;&lt;th&gt;可以补充的规则&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;AI 推荐了过时的信息&lt;/td&gt;&lt;td&gt;优先核实原始发布日期&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;AI 总结文章时遗漏关键数字&lt;/td&gt;&lt;td&gt;保留关键指标、样本和统计口径&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;AI 把个人观点写成事实&lt;/td&gt;&lt;td&gt;明确区分事实、观点和推测&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;AI 经常来问无关紧要的问题&lt;/td&gt;&lt;td&gt;低风险且可逆的选择自行判断&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;AI 研究报告内容重复&lt;/td&gt;&lt;td&gt;每次检查历史结论，突出新增信息&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;AI 写作过于机械&lt;/td&gt;&lt;td&gt;参考本人过去的写作样本&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;同时也要判断错误是否来自模型能力不足或工具故障。有些错误需要换工具、补充资料或者由人处理。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;手册补充 · 复盘一次委派错误&lt;/strong&gt;&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.65;padding-top:2.7rem"&gt;&lt;code class="language-text" data-lang="text"&gt;这次我期待［结果］，实际得到［结果］。请把偏差定位到原始输入或执行步骤。
 先判断原因是缺信息、优先级不清、权限不够、工具失败，还是已有明确规则却没执行。
 如果值得形成规则，给出最短的一条，并写清适用范围、触发条件、动作、例外和何时问我。
 分别用一个应该拦截和一个应该放行的例子检验这条规则。
 如果只是临时要求，就只记录在当前任务。不要自动上升为长期偏好。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;h2 id="追踪新文章和访谈之后可以怎么用"&gt;追踪新文章和访谈之后，可以怎么用？&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;提示词 10 · 深读一篇文章或访谈（对话原文）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;请深度分析这篇文章或访谈。
-
-1. 最重要的五个观点是什么？
-2. 有哪些此前没有公开的新信息？
-3. 作者或受访者自己是如何实践的？
-4. 有哪些我可以直接复制的工作流？
-5. 哪些观点存在局限、争议或依赖特殊条件？
-6. 如果我只有30分钟，最值得验证哪一个方法？
-
-提供原始出处、具体数据和访谈时间点。
-明确区分当事人的说法和你的分析。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;&lt;strong&gt;提示词 11 · 选一项能在 30 分钟内验证的做法（手册补充）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;本次材料是［文章、访谈或逐字稿］，我当前的工作是［例如每周整理 AI 动态］。
-从中只选一项能在 30 分钟内验证的做法。按以下顺序给我结果。
-
-1. 谁亲自做过什么？附原文链接和段落或视频时间。分清旧方法、当前做法和设想。
-2. 这项做法依赖什么条件？哪些条件我可能不具备？
-3. 用我已有的工具设计一个最小实验。写清输入、实际产物、停止条件和对照方法。
-4. 材料够用就直接做第一版。若缺权限，改用我提供的样本，说明覆盖范围。
-5. 给出一个能说明方法没用的反例。没有测到的效果写“未测”，不要估算提升。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;拿这两期访谈试一下。把“Jason 现在建议开 20 个置顶对话”故意放进初稿。另开一个对话，把字幕、初稿和提示词 5 一起给它，看它能不能发现时态错了。合格的检查结果应该能指出，&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=168s" target="_blank" rel="noopener"&gt;02:48&lt;/a&gt; 讲的是旧配置，&lt;a class="link" href="https://www.youtube.com/watch?v=Qv5l45iveyc&amp;amp;t=424s" target="_blank" rel="noopener"&gt;07:04&lt;/a&gt; 才是采访时的做法。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;提示词 12 · 每周复盘 AI 工作流（对话原文）&lt;/strong&gt;&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma" style="white-space:pre-wrap;overflow-wrap:anywhere"&gt;&lt;code class="language-text" data-lang="text"&gt;回顾我最近一周使用 AI 完成的工作。
-
-找出：
-
-1. 我重复做了三次以上的事情。
-2. 我反复向 AI 解释的背景信息。
-3. 我经常修改 AI 输出的地方。
-4. 可以沉淀为长期记忆的偏好。
-5. 可以自动化的低风险工作。
-6. 已经没有必要保留的复杂流程。
-
-按照预计节省的时间和实施难度排序。
-
-每周只推荐最值得改进的三项，并给出具体实施方案。&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>从 365 字节的转笔程序想到 P vs NP</title><link>https://60ke.github.io/posts/pen-spinning-and-p-vs-np/</link><pubDate>Wed, 30 Dec 2026 16:15:00 +0800</pubDate><guid>https://60ke.github.io/posts/pen-spinning-and-p-vs-np/</guid><description>&lt;p&gt;“怎么搞了两天，最后就改了一行代码？”&lt;/p&gt;
+&lt;h2 id="conclusion" style="scroll-margin-top:1.5rem"&gt;结论&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;这两期访谈最重要的启发是学会委派。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Boris 在解决如何让 AI 对一整个项目持续负责，Jason 在解决如何让 AI 真正了解自己的意图、习惯和优先级。&lt;/p&gt;
+&lt;p&gt;如果每天都要向 AI 重新解释一遍自己是谁、正在做什么、喜欢什么样的结果，那么还有很大的优化空间。&lt;/p&gt;
+&lt;p&gt;最值得优先投入的三个方向是 &lt;strong&gt;长期记忆、任务委派、独立验收&lt;/strong&gt;。这三件事情做好以后，很多工作流都能够自然地简化。&lt;/p&gt;</description></item><item><title>从 365 字节的转笔程序想到 P vs NP</title><link>https://60ke.github.io/posts/pen-spinning-and-p-vs-np/</link><pubDate>Wed, 30 Dec 2026 16:15:00 +0800</pubDate><guid>https://60ke.github.io/posts/pen-spinning-and-p-vs-np/</guid><description>&lt;p&gt;“怎么搞了两天，最后就改了一行代码？”&lt;/p&gt;
 &lt;p&gt;做程序员的，应该都很熟悉这句话。改一行代码确实只要几秒钟。问题是，怎么知道该改这一行？&lt;/p&gt;
 &lt;p&gt;今天看到&lt;a class="link" href="https://36kr.com/p/4134282706806537" target="_blank" rel="noopener"&gt;一篇讲机械手转笔的文章&lt;/a&gt;，又想到了这个问题，顺便还想到了计算机科学里那个经典的 P vs NP。&lt;/p&gt;
 &lt;p&gt;翁家翌在 &lt;a class="link" href="https://trinkle23897.github.io/beating-neural-nets/" target="_blank" rel="noopener"&gt;Beating Neural Nets with Code&lt;/a&gt; 里做了个实验。他把宇树的机械手仿真环境交给 Coding Agent，让它自己想办法接住一支随机落下来的笔，转上一分钟。没给它看人是怎么转笔的，也没给它现成的奖励函数。&lt;/p&gt;
