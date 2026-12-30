@@ -4,7 +4,7 @@
 
 ## 文章
 
-- [做 Claude Code 和 Codex 的人怎么用 AI？](https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/)（2026-12-30）Boris 以前同时盯着六个终端，Jason 置顶了十几个对话。后来他们各自想了办法，让 AI 少来找自己几次。
+- [做 Claude Code 和 Codex 的人怎么用 AI？](https://60ke.github.io/posts/how-claude-code-and-codex-teams-use-ai/)（2026-12-30）两期访谈的调研问答，附视频时间点和 12 段可复制的提示词。包括项目维护、并行任务、独立审查、个人记忆、会议起草和每周复盘。
 
 - [从 365 字节的转笔程序想到 P vs NP](https://60ke.github.io/posts/pen-spinning-and-p-vs-np/)（2026-12-30）在仿真里，机械手只看一眼就能把笔转上一分钟。写出这段程序的 AI 却可以反复回看每一次失败。
 
