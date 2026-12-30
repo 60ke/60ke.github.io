@@ -23,6 +23,7 @@
   const selected = () => end !== null;
   const playing = () => !!voice;
   const now = () => buffer ? ctx.currentTime : performance.now()/1000;
+  $("mixer").addEventListener("beforetoggle", e => { if (e.newState === "open") monitor.drawImage(screen,0,0); });
   const editor = new Image();
   editor.src = "/studio/editor.webp";
   const monitor = $("monitor").getContext("2d");
@@ -256,8 +257,8 @@
   $("quickPlay").onclick = toggle;
   for (const input of fields) input.oninput = () => change(input.dataset.control,+input.value);
   for (const control of deck.querySelectorAll("[data-tip]")) {
-    control.onpointerenter = e => { if (e.pointerType === "mouse") { hover=control.dataset.tip; hint(); } };
-    control.onpointerleave = () => { hover=""; if ($("tip").textContent===control.dataset.tip) hint(); };
+    control.onpointerenter = e => { if (e.pointerType === "mouse") { hover=!buffer && ["bass","treble","volume"].includes(control.id) ? "导入音频后调节" : control.dataset.tip; hint(); } };
+    control.onpointerleave = () => { const previous=hover; hover=""; if ($("tip").textContent===previous) hint(); };
   }
 
   // Translate pointer coordinates back into the skewed LCD and volume track.
@@ -441,7 +442,7 @@
       g.fillStyle=(playing()&&amp/100*14>j) ? (j<11?"#acef89":"#ffac54") : "#475051";
       g.fillRect(210+j*5,84,3.9,3);
     }
-    monitor.drawImage(screen,0,0);
+    if ($("mixer").open || !playing()) monitor.drawImage(screen,0,0);
   }
   function progress(){
     const t=state.position;
