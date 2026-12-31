@@ -1,6 +1,31 @@
-# LookForAdmin
+# LookForAdmin · 60ke
 
-> LookForAdmin 的技术博客，分享 Go 和 Rust 开发实践、AI 编程助手源码分析、浏览器扩展和独立软件的设计与实现。
+> LookForAdmin（GitHub 用户名 60ke）的中文技术博客和项目手册。涵盖 AI 编程工具、浏览器自动化、Go 与 Rust 开发。文中版本及实验条件以原文为准。
+
+## 作者与索引
+
+- [作者及开发经历](https://60ke.github.io/about/)
+- [GitHub](https://github.com/60ke)
+- [技术专题](https://60ke.github.io/topics/)
+- [项目手册](https://60ke.github.io/projects/)
+
+## 技术专题
+
+- [AI Agent 如何使用工具](https://60ke.github.io/topics/ai-agents/)：以 OpenBridge 和机械手转笔为例，拆开 Agent 的工具调用、动作反馈和结果验收。附只读浏览器任务的核验方法。
+
+- [Codex 源码阅读](https://60ke.github.io/topics/codex/)：从 /init、上下文压缩和 /goal 的实现追踪 Codex CLI 怎样读取项目约定、保留对话信息、管理跨轮次目标。
+
+- [Claude Code 工作流](https://60ke.github.io/topics/claude-code/)：从 Claude Code 与 Codex 的初始化差异出发，整理团队约定、个人偏好与独立验收的实际做法。
+
+- [独立开发与 AI 工具](https://60ke.github.io/topics/indie-development/)：看翻译、浏览器自动化和局部修图三个项目如何从具体需求出发，确定输入、操作边界和验收方式。
+
+## 项目
+
+- [OpenBridge，让 AI 操作你正在用的 Chrome](https://60ke.github.io/projects/openbridge/)（开源项目）OpenBridge 是连接 AI Agent 和 Chrome 的开源工具。以核对项目看板为例，了解它如何沿用浏览器登录状态，以及扩展、本机服务和 MCP 客户端如何配合。
+
+- [韩梅梅，桌面划词翻译与截图识字](https://60ke.github.io/projects/hanmeimei/)（开源项目）韩梅梅是开源桌面翻译工具。文字能选中时可以直接划词，遇到图片里的英文可以截图识别。了解译文浮窗、本地模型和在线翻译服务的区别。
+
+- [AI 图像编辑器，用对话修改画布局部](https://60ke.github.io/projects/ai-image-editor/)（闭源项目）一个闭源的 AI 图像编辑项目。以绿色咖啡馆海报为例，展示怎样指定修改区域、用文字描述调色意图，并在画布上比较和撤销结果。
 
 ## 文章
 
@@ -38,7 +63,8 @@
 
 - [python爬取微博](https://60ke.github.io/posts/python%E7%88%AC%E5%8F%96%E5%BE%AE%E5%8D%9A/)（2017-04-05）记录在 Windows 7 和 Python 2.7 环境下获取微博内容的早期实践，文中环境和接口为当时版本。
 
-## 更多
-- [关于作者](https://60ke.github.io/about/)
+## 其他入口
+
 - [文章归档](https://60ke.github.io/archives/)
 - [RSS](https://60ke.github.io/index.xml)
+- [站点地图](https://60ke.github.io/sitemap.xml)
