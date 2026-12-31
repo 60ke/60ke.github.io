@@ -14,7 +14,7 @@ loading="lazy"
 &gt;在开发者工具中选中Network&amp;ndash;Preserve log,然后登录微博。在开发者工具中找到有关m.weibo.cn的复制自己的cookie&lt;img src="http://i.imgur.com/EwCHQaS.png"
 loading="lazy"
 &gt;&lt;/p&gt;
-&lt;h2 id="获取你想爬取微博的user_"&gt;&lt;strong&gt;获取你想爬取微博的user_id&lt;/strong&gt;：
+&lt;h2 id="获取你想爬取微博的user_id"&gt;&lt;strong&gt;获取你想爬取微博的user_id&lt;/strong&gt;：
 &lt;/h2&gt;&lt;p&gt;就是你要爬取的微博的主页网址中weibo.com/u/后面的数字部分&lt;img src="http://i.imgur.com/0aANYrF.png"
 loading="lazy"
 &gt;&lt;/p&gt;

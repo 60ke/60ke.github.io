@@ -1,157 +1,47 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#0b0c0d">
-  <title>60ke · LookForAdmin — AI 工具、开源项目与博客</title>
-  <meta name="description" content="LookForAdmin 的个人主页。浏览 OpenBridge、韩梅梅和 AI 图像编辑器，读一读 AI 编程、Go、Rust 与独立开发随笔。">
-  <link rel="canonical" href="https://60ke.github.io/">
-  <link rel="alternate" type="application/rss+xml" title="LookForAdmin 博客" href="/index.xml">
-  <meta property="og:title" content="60ke · LookForAdmin">
-  <meta property="og:description" content="做些自己会用的 AI 工具。开源项目、创作工具与技术博客。">
-  <meta property="og:url" content="https://60ke.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="zh_CN">
-  <meta name="author" content="LookForAdmin">
-  <link rel="icon" href="/studio/wave.svg" type="image/svg+xml">
-  <link rel="preload" href="/studio/studio.webp" as="image">
-  <link rel="stylesheet" href="/studio/home.css?v=2">
-  <script defer src="/studio/deck.js?v=2"></script>
-  <script defer src="/js/blog-stats.js"></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://60ke.github.io/","mainEntity":{"@type":"Person","name":"LookForAdmin","alternateName":"60ke","sameAs":["https://github.com/60ke"]}}</script>
-</head>
-<body>
-  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1-.8.1-.8.1-.8 1.2.1 1.8 1.3 1.8 1.3 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 5 18.3 5.3 18.3 5.3c.7 1.6.3 2.8.2 3.1a4.6 4.6 0 0 1 1.2 3.2c0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></symbol>
-    <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-    <symbol id="right" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
-    <symbol id="folder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/></symbol>
-    <symbol id="read" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 8h10M7 12h10M7 16h5"/></symbol>
-    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7a5 5 0 1 1 10 0v3"/></symbol>
-    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
-  </svg>
-  <a href="#projects" class="skip">跳到项目</a>
-  <div class="page">
-    <header class="top">
-      <a class="brand" href="/" aria-label="LookForAdmin 首页"><img width="36" height="30" alt="" src="/studio/wave.svg">LookForAdmin</a>
-      <nav aria-label="主导航"><a href="#projects">作品</a><a href="/blog/">博客</a><a href="/about/">关于</a></nav>
-      <a class="profile" href="https://github.com/60ke" aria-label="60ke 的 GitHub 主页"><svg><use href="#github"/></svg><span>GitHub</span><svg class="diag"><use href="#up"/></svg></a>
-    </header>
-    <main>
-      <section class="hero" aria-label="个人主页">
-        <div class="intro">
-          <h1 aria-label="60ke">
-            <svg class="wordmark" viewBox="0 0 405 132" role="img" aria-label="60ke">
-              <path fill-rule="evenodd" d="M17 1H95V30H36L34 32V45H81L97 61V115L80 131H17L1 114V18ZM36 76 34 78V99H64V76ZM121 1H173L189 17V115L173 131H120L103 114V17ZM135 31V101H157V31ZM195 1H225V68L248 31H284L251 77L282 131H245L225 94V131H195ZM298 31H350L364 46V86L358 92H312V106H361V122L352 131H294L281 118V48ZM312 56V71H334V56Z"/>
-              <path fill="#b4f999" d="M374 100H405V131H374Z"/>
-            </svg>
-          </h1>
-          <p>做些自己会用的 AI 工具。</p>
-          <div class="actions">
-            <a class="cta primary" href="#projects"><svg><use href="#folder"/></svg>我的项目</a>
-            <a class="cta" href="/blog/"><svg><use href="#read"/></svg>读博客<svg class="diag"><use href="#up"/></svg></a>
-          </div>
-        </div>
-
-        <div class="deck" role="group" aria-label="60ke 交互剪辑台">
-          <div class="machine">
-            <div class="hardware"></div>
-            <div class="lcd" id="timeline" tabindex="0" role="slider" aria-label="播放位置" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" data-tip="拖动时间轴 · 定位">
-              <canvas width="870" height="495" aria-hidden="true"></canvas>
-            </div>
-            <div id="wheel" class="encoder" tabindex="0" role="slider" aria-label="旋钮调节播放位置" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" data-tip="拖动大旋钮 · 快进或倒退"><i></i></div>
-            <div class="rotary" id="bass" tabindex="0" role="slider" aria-label="低音" aria-valuemin="-12" aria-valuemax="12" aria-valuenow="0" data-tip="上下拖动 · 低音"></div>
-            <div class="rotary" id="treble" tabindex="0" role="slider" aria-label="高音" aria-valuemin="-12" aria-valuemax="12" aria-valuenow="0" data-tip="上下拖动 · 高音"></div>
-            <div class="rotary" id="speed" tabindex="0" role="slider" aria-label="播放速度" aria-valuemin="0.5" aria-valuemax="1.5" aria-valuenow="1" data-tip="上下拖动 · 速度"></div>
-            <div class="level" id="volume" tabindex="0" role="slider" aria-label="音量" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45" data-tip="推子 · 音量"><i></i></div>
-            <button id="play" class="key" aria-label="播放" data-tip="播放 / 暂停"><i></i></button>
-            <button id="skip" class="key" aria-label="快进 4 秒" data-tip="快进 4 秒"></button>
-            <button id="cut" class="key" aria-label="标记循环起点" data-tip="剪刀 · 标记循环起点"></button>
-            <button id="stop" class="key" aria-label="停止并复位" data-tip="停止并复位"></button>
-          </div>
-          <div class="deck-bar">
-            <button id="quickPlay" aria-label="播放作品"><span class="play-icon"></span></button>
-            <span id="counter">00:00 / 00:24</span><span class="separator"></span>
-            <button id="guide" aria-haspopup="dialog"><span id="tip">播放作品 · 静音</span><span class="question">?</span></button>
-            <span class="separator"></span><button id="loadSound" aria-haspopup="dialog">导入音频</button>
-          </div>
-          <span id="live" class="sr" aria-live="polite"></span>
-        </div>
-      </section>
-
-      <div class="columns">
-        <section id="projects">
-          <div class="heading"><h2>项目</h2><a class="catalog" href="/apps/">全部应用 <svg class="diag"><use href="#up"/></svg></a></div>
-          <a class="project row" href="https://github.com/60ke/openBridge">
-            <span class="appicon bridge"></span>
-            <div><h3>OpenBridge <small><svg><use href="#github"/></svg>开源</small></h3><p>让 AI 操作你的浏览器</p></div>
-            <svg class="go"><use href="#right"/></svg>
-          </a>
-          <a class="project row" href="https://github.com/60ke/hanmeimei">
-            <span class="appicon han"></span>
-            <div><h3>韩梅梅 <small><svg><use href="#github"/></svg>开源</small></h3><p>桌面翻译与截图识字</p></div>
-            <svg class="go"><use href="#right"/></svg>
-          </a>
-          <button id="editor" class="project row showcase" aria-haspopup="dialog">
-            <img width="1913" height="861" src="/studio/editor.webp" alt="AI 图像编辑器界面，选中绿色海报进行局部修改">
-            <span class="copy"><strong>AI 图像编辑器 <small><svg><use href="#lock"/></svg>闭源</small></strong><span>对话式局部修图</span></span>
-            <svg class="go"><use href="#right"/></svg>
-          </button>
-        </section>
-        <section id="blog">
-          <div class="heading"><h2>博客</h2><a href="/blog/">全部文章 <svg class="diag"><use href="#up"/></svg></a></div>
-          <a class="post row" href="/posts/how-claude-code-and-codex-teams-use-ai/">
-            <div><time datetime="2026-12-30">2026.12.30</time><h3>做 Claude Code 和 Codex 的人怎么用 AI？</h3></div>
-            <svg class="diag"><use href="#up"/></svg>
-          </a>
-          <a class="post row" href="/posts/pen-spinning-and-p-vs-np/">
-            <div><time datetime="2026-12-30">2026.12.30</time><h3>从 365 字节的转笔程序想到 P vs NP</h3></div>
-            <svg class="diag"><use href="#up"/></svg>
-          </a>
-          <a class="post row" href="/posts/2026-software-for-myself/">
-            <div><time datetime="2026-12-28">2026.12.28</time><h3>2026 年，给自己写了点软件</h3></div>
-            <svg class="diag"><use href="#up"/></svg>
-          </a>
-        </section>
-      </div>
-      <section class="credits" aria-label="参与开发的项目">
-        <div class="by"><svg viewBox="0 0 94 30" aria-hidden="true"><path d="M1 15h.1M6 15h.1M11 15h.1M17 14v2m6-4v6m5-9v12m6-17v22m5-19v16m6-13v10m5-6v2m7-4v6m6-12v18m6-15v12m5-8v4m6-2h.1m5 0h.1m5 0h.1"/></svg><h2>参与开发</h2></div>
-        <ul><li>ListenHub</li><li>mulan.pro</li><li>自动切片</li><li>对话剪辑</li></ul>
-      </section>
-    </main>
-    <footer>
-      <nav aria-label="博客工具"><a href="/search/">搜索</a><a href="/archives/">归档</a><a href="/index.xml">RSS</a></nav>
-      <div class="stats" aria-label="访问统计"><span>今日访客 <b data-count="visitors">—</b></span><span>今日浏览 <b data-count="views">—</b></span><span>累计浏览 <b data-count="total">—</b></span></div>
-    </footer>
-  </div>
-
-  <dialog id="preview" aria-labelledby="preview-title">
-    <div class="dialog-head"><h2 id="preview-title">AI 图像编辑器 <small><svg><use href="#lock"/></svg>闭源项目</small></h2><button class="dismiss" aria-label="关闭预览"><svg><use href="#close"/></svg></button></div>
-    <p>选中需要修改的区域，直接用对话调整颜色、替换背景，也可以随时恢复到之前的画布。</p>
-    <a href="/studio/editor.webp" target="_blank" rel="noopener" aria-label="查看原尺寸截图"><img src="/studio/editor.webp" loading="lazy" alt="编辑器的画布和右侧 AI 助手对话面板"></a>
-    <a class="full" href="/studio/editor.webp" target="_blank" rel="noopener">查看原图 <svg class="diag"><use href="#up"/></svg></a>
-  </dialog>
-  <dialog id="mixer" aria-labelledby="mix-title">
-    <div class="dialog-head"><h2 id="mix-title">60ke 剪辑台</h2><button class="dismiss" aria-label="关闭控制面板"><svg><use href="#close"/></svg></button></div>
-    <p>默认播放 24 秒静音作品展示。拖动屏幕或大旋钮定位，橙色键复位。导入音频后，可以用推子调音量，用左侧旋钮调低音、高音和速度。</p>
-    <canvas id="monitor" width="870" height="495" aria-label="剪辑台显示屏"></canvas>
-    <div class="transport">
-      <button data-action="play">播放</button><button data-action="skip">+4 秒</button><button data-action="cut">标记起点</button><button data-action="stop">复位</button>
-    </div>
-    <p id="cutInfo">用剪刀依次标记起点与终点，再次点击取消片段循环。</p>
-    <div class="sliders">
-      <label>位置<input type="range" min="0" max="24" step=".01" value="0" data-control="position"><output>00:00</output></label>
-      <label>音量<input type="range" min="0" max="100" value="45" data-control="volume"><output>45%</output></label>
-      <label>低音<input type="range" min="-12" max="12" value="0" data-control="bass"><output>0 dB</output></label>
-      <label>高音<input type="range" min="-12" max="12" value="0" data-control="treble"><output>0 dB</output></label>
-      <label>速度<input type="range" min=".5" max="1.5" step=".05" value="1" data-control="speed"><output>1×</output></label>
-    </div>
-    <div class="local">
-      <input type="file" accept="audio/*" hidden id="file">
-      <button id="choose">导入本地音频</button><button id="restore" hidden>恢复作品展示</button>
-      <span id="fileInfo" role="status">在浏览器内试听前 24 秒，不会上传文件。</span>
-    </div>
-  </dialog>
-</body>
-</html>
+<!doctype html><html lang=zh-CN data-edition=A data-scheme=light><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name=theme-color content="#f8efdf"><script>try{localStorage.getItem("60ke:edition")==="D"&&(document.documentElement.dataset.edition="D")}catch{}</script><title>60ke · LookForAdmin — AI 工具、开源项目与博客</title><meta name=description content="LookForAdmin 的技术博客，分享 Go 和 Rust 开发实践、AI 编程助手源码分析、浏览器扩展和独立软件的设计与实现。"><link rel=canonical href=https://60ke.github.io/><link rel=icon href=/img/favicon.ico><link rel=alternate type=application/rss+xml title=LookForAdmin href=/index.xml><meta property='og:title' content="60ke · LookForAdmin — AI 工具、开源项目与博客"><meta property='og:description' content="LookForAdmin 的技术博客，分享 Go 和 Rust 开发实践、AI 编程助手源码分析、浏览器扩展和独立软件的设计与实现。"><meta property='og:url' content='https://60ke.github.io/'><meta property='og:site_name' content='LookForAdmin'><meta property='og:type' content='website'><meta property='og:updated_time' content=' 2026-12-30T19:39:00+08:00 '><meta name=twitter:title content="60ke · LookForAdmin — AI 工具、开源项目与博客"><meta name=twitter:description content="LookForAdmin 的技术博客，分享 Go 和 Rust 开发实践、AI 编程助手源码分析、浏览器扩展和独立软件的设计与实现。"><meta name=robots content="max-image-preview:large"><meta property="og:locale" content="zh_CN"><script type=application/ld+json>{"@context":"https://schema.org","@type":"Blog","author":{"@type":"Person","name":"LookForAdmin","sameAs":["https://github.com/60ke"],"url":"https://60ke.github.io/about/"},"description":"LookForAdmin 的技术博客，分享 Go 和 Rust 开发实践、AI 编程助手源码分析、浏览器扩展和独立软件的设计与实现。","inLanguage":"zh-CN","name":"LookForAdmin","url":"https://60ke.github.io/"}</script><link rel=stylesheet href=/editions/site.css><script defer src=/editions/site.js></script><script defer src=/editions/art.js></script><meta name=generator content="Hugo 0.172.1"></head><body class=front><a href=#main class=skip>跳到内容</a><header class=mast><a class=brand href=/><svg viewBox="0 0 52 32" width="43" height="28" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"><path class="only-a" d="M1 19h7l3-7 4 12 5-20 5 25 5-21 4 15 3-10 4 7 3-3h7"/><g class="only-d"><path d="M10 14 13 2l9 6q4-1 8 0l9-6 3 13q5 15-16 15T10 14zM4 18l9 2m-8 6 9-3m34-5-9 2m8 6-9-3M19 16v1m14-1v1m-10 4q3 5 6 0"/></g></svg>LookForAdmin</a><nav aria-label=主导航><a href=/#projects>作品</a>
+<a href=/blog/ class=current>博客</a>
+<a href=/about/>关于</a>
+<a class=find href=/search/ aria-label=搜索文章><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7.5"/><path d="M16 16l6 6"/></svg></a></nav><div class=tools><div class=choices role=group aria-label=选择主题><button type=button data-edition-choice=A aria-pressed=true title=个人刊物 aria-label="A 个人刊物">A<span> 刊物</span></button>
+<button type=button data-edition-choice=D aria-pressed=false title=窗边手记 aria-label="D 窗边手记">D<span> 手记</span></button></div><a class=gh href=https://github.com/60ke>GitHub ↗</a></div></header><main id=main><h1 class=sr>60ke · LookForAdmin 的项目与博客</h1><section class="only-a front-a" aria-label=个人刊物><div class=scene data-art=A><img src=/editions/a.webp width=1586 height=992 alt="60ke 个人刊物，掌心上方悬着一台微笑的复古电脑" fetchpriority=high>
+<canvas width=1586 height=992 aria-hidden=true></canvas>
+<button data-hit=face title=点一下电脑 aria-label=切换电脑的像素表情></button>
+<button data-hit=disk title=点击或向下拖动软盘 aria-label=装入或弹出软盘 aria-pressed=false></button>
+<button data-hit=mouse title=按下鼠标 aria-label=用鼠标控制电脑></button>
+<button data-hit=stamp title=收藏本期封面文章 data-href=/posts/2026-software-for-myself/ aria-pressed=false aria-label=收藏本期封面文章></button></div><div class=cover-layout><div class=feature><div class=issue><span class=square></span> 本期封面　 /　 2026.12.28</div><h2><a href=/posts/2026-software-for-myself/ data-open>2026 年，<br>给自己写了点软件<i>↗</i></a></h2></div><div class=latest><div class=legend><h2>最近文章</h2><a class=all href=/blog/>全部文章 ↗</a></div><a class=latest-item href=/posts/how-claude-code-and-codex-teams-use-ai/ data-open><time datetime=2026-12-30><span class=only-d>2026.</span>12.30</time>
+<span>做 Claude Code 和 Codex 的人怎么用 AI？</span>
+<i aria-hidden=true>↗</i>
+</a><a class=latest-item href=/posts/pen-spinning-and-p-vs-np/ data-open><time datetime=2026-12-30><span class=only-d>2026.</span>12.30</time>
+<span>从 365 字节的转笔程序想到 P vs NP</span>
+<i aria-hidden=true>↗</i>
+</a><a class=latest-item href=/posts/codex-claude-init-command-comparison/ data-open><time datetime=2026-05-27><span class=only-d>2026.</span>05.27</time>
+<span>Codex 与 Claude Code 的 /init 命令</span>
+<i aria-hidden=true>↗</i>
+</a><a class="only-d more" href=/blog/>全部文章 →</a></div><a class=corner draggable=false href=/posts/2026-software-for-myself/ data-open aria-label=拖动页角，翻开本期封面文章 title=拖动页角翻页></a></div></section><section class="only-d front-d" aria-label=窗边手记><div class=desk-copy><h2 class=handwriting><span class=sr>60ke 的手记</span></h2><p>写代码，做工具，偶尔写写字。</p><div class=quick><a href=https://github.com/60ke/openBridge>OpenBridge ↗</a><a href=https://github.com/60ke/hanmeimei>韩梅梅 ↗</a></div><div class=latest><div class=legend><h2>最近文章</h2><a class=all href=/blog/>全部文章 ↗</a></div><a class=latest-item href=/posts/how-claude-code-and-codex-teams-use-ai/ data-open><time datetime=2026-12-30><span class=only-d>2026.</span>12.30</time>
+<span>做 Claude Code 和 Codex 的人怎么用 AI？</span>
+<i aria-hidden=true>↗</i>
+</a><a class=latest-item href=/posts/pen-spinning-and-p-vs-np/ data-open><time datetime=2026-12-30><span class=only-d>2026.</span>12.30</time>
+<span>从 365 字节的转笔程序想到 P vs NP</span>
+<i aria-hidden=true>↗</i>
+</a><a class=latest-item href=/posts/2026-software-for-myself/ data-open><time datetime=2026-12-28><span class=only-d>2026.</span>12.28</time>
+<span>2026 年，给自己写了点软件</span>
+<i aria-hidden=true>↗</i>
+</a><a class="only-d more" href=/blog/>全部文章 →</a></div></div><div class=scene data-art=D><img src=/editions/d.webp alt=窗边工作室，列车穿过城市，橘猫趴在剪辑台旁 loading=lazy width=1586 height=992>
+<canvas width=1586 height=992 aria-hidden=true></canvas>
+<button data-hit=sky aria-label=点击或左右拖动切换昼夜 title=拖动天色 aria-pressed=false></button>
+<button data-hit=train aria-label=让列车开过 title=下一趟列车></button>
+<button data-hit=cat aria-label=摸摸猫 title=摸摸猫></button>
+<button data-hit=coffee aria-label=给咖啡加热 title=热咖啡></button>
+<button data-hit=cut aria-label=演示如何剪掉停顿 title=对话剪辑></button>
+<a data-hit=book href=/archives/ data-open aria-label=翻开手账，查看文章归档 title=打开归档></a><a data-hit=laptop href=#projects aria-label=我的作品 title=我的作品></a></div></section><section id=projects class=projects><div class=legend><h2>我的作品</h2><a href=/apps/>全部应用 ↗</a></div><div class=worklist><a href=https://github.com/60ke/openBridge><small>01　开源</small><strong>OpenBridge ↗</strong><span>让 AI 操作浏览器</span></a>
+<a href=https://github.com/60ke/hanmeimei><small>02　开源</small><strong>韩梅梅 ↗</strong><span>桌面翻译与截图识字</span></a>
+<a href=/studio/editor.webp id=editor-open><small>03　闭源</small><strong>AI 图像编辑器 ↗</strong><span>对话式局部修图</span></a>
+<a href=/studio/><small>04　交互实验</small><strong>声音剪辑台 ↗</strong><span>导入音频，试听和调节片段</span></a></div><p class=credits>参与开发　 ListenHub　/　mulan.pro　/　自动切片　/　对话剪辑</p><dialog id=editor-preview aria-labelledby=preview-title><div class=legend><h2 id=preview-title>AI 图像编辑器 · 闭源</h2><form method=dialog><button>关闭 ×</button></form></div><p>选中一块画面，用对话修改颜色、替换背景，也可以回到之前的画布。</p><a href=/studio/editor.webp target=_blank rel=noopener><img src=/studio/editor.webp loading=lazy alt="AI 助手对选中的海报局部调色"></a></dialog></section></main><footer class=endnote><nav aria-label=站点链接><a href=/blog/>全部文章</a>
+<a href=/archives/>归档</a>
+<a href=/tags/>标签</a>
+<a href=/categories/>分类</a>
+<a href=/search/>搜索</a>
+<a href=/drafts/>草稿箱</a>
+<a href=/index.xml>RSS</a>
+<a href=https://github.com/60ke>GitHub ↗</a></nav><small>© 2020–2026 LookForAdmin　·　Hugo</small><style>.site-footer .blog-stats{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;margin:10px 0;color:var(--card-text-color-secondary);font-size:1.3rem;line-height:1.6}.blog-stats span{white-space:nowrap}.blog-stats b{font-variant-numeric:tabular-nums;color:var(--card-text-color-main);margin-left:5px;font-weight:600}</style><section class=blog-stats aria-label=访问统计 title="北京时间，今日访客按浏览器去重。统计始于 2026 年 12 月 29 日"><span>今日访客<b data-count=visitors>—</b></span>
+<span>今日浏览<b data-count=views>—</b></span>
+<span>累计浏览<b data-count=total>—</b></span></section><script defer src=/js/blog-stats.js></script></footer><div class=sheet aria-hidden=true></div><span id=edition-note class=sr role=status></span></body></html>
